@@ -36,6 +36,49 @@
     });
   });
 
+  var publicationList = document.querySelector(".publication-list");
+  if (publicationList) {
+    var publicationsByYear = {};
+    Array.prototype.slice.call(publicationList.querySelectorAll(".publication")).forEach(function (publication) {
+      var year = publication.querySelector(".publication-year").textContent.trim();
+      if (!publicationsByYear[year]) publicationsByYear[year] = [];
+      publicationsByYear[year].push(publication);
+    });
+
+    var publicationYears = Object.keys(publicationsByYear).sort(function (a, b) {
+      return Number(b) - Number(a);
+    });
+    while (publicationList.firstChild) {
+      publicationList.removeChild(publicationList.firstChild);
+    }
+    publicationYears.forEach(function (year, index) {
+      var group = document.createElement("details");
+      group.className = "publication-year-group";
+      group.open = index === 0;
+
+      var summary = document.createElement("summary");
+      summary.className = "publication-year-summary";
+      var label = document.createElement("span");
+      label.className = "publication-group-year";
+      label.textContent = year;
+      var count = document.createElement("span");
+      count.className = "publication-group-count";
+      count.textContent = publicationsByYear[year].length + " publication" +
+        (publicationsByYear[year].length === 1 ? "" : "s");
+      summary.appendChild(label);
+      summary.appendChild(count);
+      group.appendChild(summary);
+
+      var entries = document.createElement("div");
+      entries.className = "publication-year-items";
+      publicationsByYear[year].forEach(function (publication) {
+        entries.appendChild(publication);
+      });
+      group.appendChild(entries);
+      publicationList.appendChild(group);
+    });
+  }
+
   var bar = document.querySelector(".scroll-progress");
   function onScroll() {
     var h = document.documentElement.scrollHeight - window.innerHeight;
