@@ -308,3 +308,26 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 650; letter-spacing: -0.02em
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+.cfp-section{padding-block:2rem}
+.cfp-card{border:2px solid #b7791f;background:#fff8e6;color:#2b2b2b;border-radius:12px;padding:1.75rem 2rem;box-shadow:0 6px 24px rgba(183,121,31,.2)}
+.cfp-card h2{margin:.5rem 0}
+.cfp-badge{display:inline-block;background:#b7791f;color:#fff;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;padding:.25rem .75rem;border-radius:999px;margin:0}
+.cfp-card a{color:#7a4a05}
+.cfp-actions{display:flex;flex-wrap:wrap;gap:1.25rem;align-items:center}
+.cfp-card a.cfp-button{background:#7a4a05;color:#fff;padding:.6rem 1.1rem;border-radius:8px;text-decoration:none}
+
+.cfp-pill{display:inline-flex;align-items:center;gap:.5rem;background:#fff8e6;border:1px solid #b7791f;color:#7a4a05;font-size:.85rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;text-decoration:none;margin-bottom:1rem}
+.cfp-pill:hover{background:#b7791f;color:#fff}
+.cfp-dot{width:8px;height:8px;border-radius:50%;background:#d97706;animation:cfp-pulse 1.6s infinite}
+@keyframes cfp-pulse{50%{opacity:.3}}
+#call-for-papers{scroll-margin-top:5rem}
+
+.button-cfp{background:#fff8e6;border:1px solid #b7791f;color:#7a4a05;gap:.5rem}
+.button-cfp:hover{background:#b7791f;color:#fff}
+
+.button-cfp{background:#d97706;border-color:#d97706;color:#fff;font-weight:700;box-shadow:0 0 0 0 rgba(217,119,6,.5);animation:cfp-glow 2s infinite}
+.button-cfp:hover{background:#b45309;border-color:#b45309;color:#fff}
+.button-cfp .cfp-dot{background:#fff}
+@keyframes cfp-glow{70%{box-shadow:0 0 0 12px rgba(217,119,6,0)}100%{box-shadow:0 0 0 0 rgba(217,119,6,0)}}
+@media (prefers-reduced-motion:reduce){.button-cfp,.cfp-dot{animation:none}}
