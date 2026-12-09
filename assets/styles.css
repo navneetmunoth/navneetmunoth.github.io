@@ -331,3 +331,5 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 650; letter-spacing: -0.02em
 .button-cfp .cfp-dot{background:#fff}
 @keyframes cfp-glow{70%{box-shadow:0 0 0 12px rgba(217,119,6,0)}100%{box-shadow:0 0 0 0 rgba(217,119,6,0)}}
 @media (prefers-reduced-motion:reduce){.button-cfp,.cfp-dot{animation:none}}
+
+.last-updated{font-size:.85rem;opacity:.75}
