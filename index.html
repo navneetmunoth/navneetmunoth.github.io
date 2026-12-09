@@ -19,8 +19,12 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="stylesheet" href="assets/styles.css?v=3">
-    <script src="assets/site.js?v=3" defer></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <link rel="stylesheet" href="assets/styles.css?v=5">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+    <script src="assets/site.js?v=5" defer></script>
+    <!-- GoatCounter analytics: replace YOUR-CODE with the code registered at goatcounter.com -->
+    <script data-goatcounter="https://YOUR-CODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -35,6 +39,8 @@
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#about">About</a>
           <a href="#research">Research</a>
+          <a href="#locations">Locations</a>
+          <a href="#call-for-papers" class="nav-cfp">Call for Papers</a>
           <a href="#projects">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#cv">CV</a>
@@ -84,7 +90,7 @@
               Download CV
             </a>
             <a class="button button-ghost" href="https://www.manit.ac.in/dr-navneet-munoth">MANIT faculty page <span aria-hidden="true">↗</span></a>
-          </div>
+                        <a class="button button-cfp" href="#call-for-papers"><span class="cfp-dot" aria-hidden="true"></span>Ongoing Call for Papers <span aria-hidden="true">→</span></a>          </div>
           <div class="hero-affiliation">
             <span class="affiliation-dot" aria-hidden="true"></span>
             <span>Department of Architecture &amp; Planning<br><strong>MANIT Bhopal, India</strong></span>
@@ -270,6 +276,30 @@
         </div>
       </section>
 
+      <section class="map-section section-wrap" id="locations" aria-labelledby="locations-title">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Research geography</p>
+          <h2 id="locations-title">Places in<br><span>the work.</span></h2>
+        </div>
+        <div id="research-map" class="research-map" role="img" aria-label="Map of research locations in India, including Bhopal, Ujjain, Omkareshwar, Jaipur, Bengaluru, Kanpur and the River Narmada"></div>
+      </section>
+
+      <section class="cfp-section section-wrap" id="call-for-papers" aria-labelledby="cfp-title">
+        <div class="cfp-card">
+          <p class="cfp-badge">Call for Papers · Open for submission</p>
+          <h2 id="cfp-title">Remote Sensing and GeoAI for Waterbody Restoration and Sustainable Water Resource Management</h2>
+          <p class="cfp-journal"><a href="https://www.sciencepublishinggroup.com/journal/138/home">American Journal of Remote Sensing</a> · Special Issue · Lead Guest Editor: Navneet Munoth</p>
+          <p>Contributions on remote sensing, GIS and GeoAI for waterbody mapping, water quality, restoration prioritization, digital twins and water governance are invited, with particular interest in India and other rapidly developing regions.</p>
+          <p><strong>Submission deadline: 30 November 2027</strong></p>
+          <p class="cfp-actions">
+            <a class="cfp-button" href="https://www.sciencepublishinggroup.com/journal/special-issue/138013#submission">Submit to this special issue →</a>
+            <a href="https://www.sciencepublishinggroup.com/journal/special-issue/138013">About the special issue</a>
+            <a href="https://medium.com/@nsgeoai/call-for-papers-remote-sensing-and-geoai-for-waterbody-restoration-and-sustainable-water-resource-fbb8c4b76235">Read on Medium ↗</a>
+            <a href="https://www.linkedin.com/feed/update/urn:li:activity:7534387259719172097/">LinkedIn post ↗</a>
+          </p>
+        </div>
+      </section>
+
       <section class="projects-section section-wrap" id="projects" aria-labelledby="projects-title">
         <div class="projects-heading">
           <div class="section-heading">
@@ -296,11 +326,11 @@
             <p>Principal Investigator with three Co-Investigators. Indian Knowledge Systems (IKS) Division, Ministry of Education, Government of India.</p>
             <span class="project-amount">₹8.68 lakh</span>
           </article>
-          <article class="project-card" data-status="completed">
-            <div class="project-meta"><span class="status status-completed">Completed</span><span>2022–2023</span></div>
-            <h3>Review of preliminary design, Statue of Oneness Project, Omkareshwar</h3>
-            <p>Co-Principal Investigator in the Architecture and Planning team. Madhya Pradesh State Tourism Development Corporation (MPSTDC).</p>
-            <span class="project-amount">₹25 lakh consultancy</span>
+          <article class="project-card" data-status="ongoing">
+            <div class="project-meta"><span class="status status-ongoing">Ongoing</span></div>
+            <h3>River-Sensitive Urban Sanitation: A longitudinal exploration of the Thematic Link between the Health of the River Narmada and Its Adjoining Urban Settlements</h3>
+            <p>Co-Principal Investigator with the PI and three Co-PIs. Indian Council of Social Science Research (ICSSR).</p>
+            <span class="project-amount">₹1.25 crore</span>
           </article>
           <article class="project-card" data-status="completed">
             <div class="project-meta"><span class="status status-completed">Completed</span><span>2016</span></div>
@@ -318,11 +348,6 @@
             <div class="project-meta"><span class="status status-completed">Patent filed</span><span>2023</span></div>
             <h3>Apparatus for measuring ethanol in motor spirit</h3>
             <p>Filed with the Controller General of Patents, Designs &amp; Trade Marks, Government of India. Registration number 202321048258.</p>
-          </article>
-          <article class="project-card" data-status="completed">
-            <div class="project-meta"><span class="status status-completed">Completed</span><span>2025</span></div>
-            <h3>Smart Buildings and Cities with Remote Sensing &amp; GIS</h3>
-            <p>Authored book published by Taylor &amp; Francis.</p>
           </article>
         </div>
       </section>
@@ -925,8 +950,8 @@
                 <div><h3>Study of Design Principles and Indigenous Construction Techniques Used in Mahakaal Temple, Ujjain Across Era</h3><p>Principal Investigator with three Co-Investigators · ₹8,68,000 · Indian Knowledge Systems (IKS) Division, Ministry of Education, Government of India · 2023–2025.</p></div>
               </div>
               <div class="cv-record">
-                <span>2022—2023</span>
-                <div><h3>Review of preliminary design, Statue of Oneness Project, Omkareshwar</h3><p>Co-Principal Investigator in the Architecture and Planning team · ₹25 lakh consultancy · Madhya Pradesh State Tourism Development Corporation (MPSTDC), Government of Madhya Pradesh.</p></div>
+                <span>Ongoing</span>
+                <div><h3>River-Sensitive Urban Sanitation: A longitudinal exploration of the Thematic Link between the Health of the River Narmada and Its Adjoining Urban Settlements</h3><p>Co-Principal Investigator with the PI and three Co-PIs · ₹1.25 crore · Indian Council of Social Science Research (ICSSR).</p></div>
               </div>
               <div class="cv-record">
                 <span>2016</span>
@@ -1006,6 +1031,7 @@
       <div class="section-wrap footer-inner">
         <a class="footer-brand" href="#home">Dr. Navneet Munoth</a>
         <p>Architecture, planning &amp; the places we share.</p>
+        <p class="last-updated">Last updated: <time datetime="2026-12-09">9 December 2026</time></p>
         <a class="back-to-top" href="#home">Back to top ↑</a>
         <a class="back-to-top" href="assets/Navneet-Munoth-CV.pdf" download>Download CV</a>
       </div>

@@ -1,0 +1,29 @@
+name: Update last-updated date
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update-date:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-actions[bot]'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update footer date
+        run: |
+          iso=$(date -u +%F)
+          human=$(date -u +'%-d %B %Y')
+          sed -i -E "s|(<p class=\"last-updated\">Last updated: )<time datetime=\"[^\"]*\">[^<]*</time>|\1<time datetime=\"${iso}\">${human}</time>|" index.html
+
+      - name: Commit change
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update last-updated date"
+          git push
