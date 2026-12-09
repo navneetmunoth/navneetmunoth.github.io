@@ -133,7 +133,8 @@
 
   var mapEl = document.getElementById("research-map");
   if (mapEl && window.L) {
-    var map = L.map(mapEl, { scrollWheelZoom: false }).setView([23.5, 78], 5);
+    var map = L.map(mapEl, { scrollWheelZoom: false, zoomSnap: 0.25 });
+    map.fitBounds([[6.5, 68], [37.5, 97.5]]);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
       maxZoom: 12,
       attribution: "Tiles &copy; Esri, HERE, Garmin, FAO, NOAA, USGS, OpenStreetMap contributors"
