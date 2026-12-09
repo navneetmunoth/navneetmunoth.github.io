@@ -134,9 +134,9 @@
   var mapEl = document.getElementById("research-map");
   if (mapEl && window.L) {
     var map = L.map(mapEl, { scrollWheelZoom: false }).setView([23.5, 78], 5);
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}", {
       maxZoom: 12,
-      attribution: "&copy; OpenStreetMap contributors"
+      attribution: "Tiles &copy; Esri, HERE, Garmin, FAO, NOAA, USGS, OpenStreetMap contributors"
     }).addTo(map);
 
     var narmada = [[22.67, 81.75], [23.13, 79.95], [22.75, 77.72], [22.24, 76.15], [22.18, 75.59], [21.7, 72.99], [21.65, 72.55]];
