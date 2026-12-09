@@ -350,3 +350,16 @@ h1, h2, h3 { font-family: var(--sans); font-weight: 650; letter-spacing: -0.02em
 @media (prefers-reduced-motion:reduce){.river-line,.map-pulse span{animation:none}}
 
 .site-nav a.nav-cfp{color:#b45309;font-weight:700}
+
+.site-nav{flex-wrap:nowrap}
+.site-nav a{white-space:nowrap;padding:8px 9px;font-size:.9rem}
+.header-inner{gap:12px}
+.brand-name{font-size:1rem}
+.header-cta{padding:8px 16px;font-size:.88rem}
+@media (max-width:1180px){.header-cta{display:none}}
+.patent-section{padding-block:3rem}
+.patent-card{display:flex;gap:1.25rem;align-items:flex-start;margin-top:28px;padding:1.5rem 1.75rem;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+.patent-card h3{margin:.4rem 0}
+.patent-card p{margin:0;color:var(--muted)}
+
+.research-map{height:580px}
